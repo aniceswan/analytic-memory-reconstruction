@@ -146,6 +146,7 @@ is [`RESULTS_LOG.md`](eksperimen/e9_memory_leak/RESULTS_LOG.md).
 | | Folder | Inside |
 |:-:|---|---|
 | 🧪 | [**`eksperimen/e9_memory_leak/`**](eksperimen/e9_memory_leak/) | the attack (`attack.py`), every experiment (`run.py`), all raw results |
+| ⚖️ | [`…/baselines/`](eksperimen/e9_memory_leak/baselines/) | the same memories against gradient descent, NMF, ICA, and L-BFGS |
 | ☁️ | [`…/kaggle/`](eksperimen/e9_memory_leak/kaggle/) | the 32 Kaggle kernels used for the runs that take hours |
 | 📦 | [`…/kaggle_out/`](eksperimen/e9_memory_leak/kaggle_out/) · [`…/laptop_out/`](eksperimen/e9_memory_leak/laptop_out/) | what those runs wrote, and how to read it |
 | 🎨 | [`docs/`](docs/) | `make_assets.py` draws every picture on this page from the result files |

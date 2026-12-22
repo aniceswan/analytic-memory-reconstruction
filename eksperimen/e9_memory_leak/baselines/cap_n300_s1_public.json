@@ -1,0 +1,1 @@
+{"n": 300, "seed": 1, "init": "public", "dead": 8, "iters": 7696, "seconds": 130.0, "loss": 0.012532006178912383, "below_1pct": 0, "below_10pct": 0, "median_err": 0.45772298809184003}

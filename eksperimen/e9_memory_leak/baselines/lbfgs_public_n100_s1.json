@@ -1,0 +1,1 @@
+{"method": "lbfgs_public", "n": 100, "seed": 1, "exact_1pct": 0, "reid": 61, "median_err": 0.3118321882875146, "memory_mismatch": 0.011128813988571278, "seconds": 780.0, "iters": 17560}

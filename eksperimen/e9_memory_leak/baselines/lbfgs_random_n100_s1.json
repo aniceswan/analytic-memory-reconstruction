@@ -1,0 +1,1 @@
+{"method": "lbfgs_random", "n": 100, "seed": 1, "exact_1pct": 0, "reid": 59, "median_err": 0.33959822866109696, "memory_mismatch": 0.012709457105580663, "seconds": 780.0, "iters": 21569}

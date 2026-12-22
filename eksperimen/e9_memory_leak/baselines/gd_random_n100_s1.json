@@ -1,0 +1,1 @@
+{"method": "gd_random", "n": 100, "seed": 1, "exact_1pct": 0, "reid": 15, "median_err": 0.4670109692838542, "memory_mismatch": 0.024021226865324388, "seconds": 45.0, "iters": 1607}

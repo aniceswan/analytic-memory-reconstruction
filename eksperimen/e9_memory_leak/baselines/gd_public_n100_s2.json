@@ -1,0 +1,1 @@
+{"method": "gd_public", "n": 100, "seed": 2, "exact_1pct": 95, "reid": 100, "median_err": 0.0015833983075314948, "memory_mismatch": 0.0003441421218622653, "seconds": 780.0, "iters": 19042}

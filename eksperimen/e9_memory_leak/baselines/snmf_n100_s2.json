@@ -1,0 +1,1 @@
+{"method": "snmf", "n": 100, "seed": 2, "exact_1pct": 2, "reid": 84, "median_err": 0.15088385055930995, "memory_mismatch": 0.003365743671314147, "seconds": 780.1, "iters": 116520}
