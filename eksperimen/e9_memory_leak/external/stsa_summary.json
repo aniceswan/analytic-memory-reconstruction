@@ -166,5 +166,33 @@
   "margin_min": 0.21969092359532938,
   "margin_med": 0.49306369603356176,
   "seconds": 50.2
+ },
+ "public500": {
+  "case": "public_n500_100c_f32_s9",
+  "n": 500,
+  "classes": 100,
+  "prec": "f32",
+  "correct": 500,
+  "wrong": 0,
+  "found": 500,
+  "max_err": 4.512519341238602e-06,
+  "med_err": 1.696341748959456e-06,
+  "margin_min": 0.2040170580148697,
+  "margin_med": 0.505270779132843,
+  "seconds": 345.5
+ },
+ "public1000": {
+  "case": "public_n1000_10c_f32_s21",
+  "n": 1000,
+  "classes": 10,
+  "prec": "f32",
+  "correct": 1000,
+  "wrong": 0,
+  "found": 1000,
+  "max_err": 1.7075094787322907e-05,
+  "med_err": 5.03698394979076e-06,
+  "margin_min": 0.1525455117225647,
+  "margin_med": 0.5115336179733276,
+  "seconds": 5594.3
  }
 }

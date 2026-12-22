@@ -1,0 +1,30 @@
+{
+ "kind": "cifar",
+ "classes": 10,
+ "n": 50,
+ "gamma": 0.1,
+ "D": 8192,
+ "seed": 201,
+ "tolcap": 0.02,
+ "plain": false,
+ "C_rel_error": 3.971043481744442e-05,
+ "rank": 50,
+ "tol": 0.0001,
+ "found_per_tol": {
+  "1e-05": 2,
+  "0.0001": 48
+ },
+ "trials": 159,
+ "stale": 17,
+ "failed": 91,
+ "workers": 6,
+ "left": 0,
+ "seconds": 1344.0,
+ "sum_residual": 1.0602759422323908e-05,
+ "noise_level": 9.101158403972429e-06,
+ "stop": "rank exhausted",
+ "correct": 50,
+ "wrong": 0,
+ "median_err": 1.5531064909646732e-06,
+ "max_err": 6.631477051686975e-06
+}

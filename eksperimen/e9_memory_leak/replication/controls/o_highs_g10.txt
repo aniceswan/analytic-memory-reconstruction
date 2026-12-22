@@ -1,0 +1,1 @@
+base_acilmax_1kelas_n200_g10_tol0.02.npz g 10.0 highs cap 0.02 Cerr 6.0e-06 CORRECT 110 WRONG 32 med 4.0e-02 max 7.0e-01 {'rank': 200, 'tol': 0.02, 'left': 58, 'seconds': 2701.8, 'stop': 'time limit', 'sum_residual': 0.13496197707432278, 'noise_level': 9.589604892140332e-08, 'trials': 182} None

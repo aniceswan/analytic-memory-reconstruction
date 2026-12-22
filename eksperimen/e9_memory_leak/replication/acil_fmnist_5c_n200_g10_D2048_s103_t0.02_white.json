@@ -1,0 +1,30 @@
+{
+ "kind": "fmnist",
+ "classes": 5,
+ "n": 200,
+ "gamma": 10.0,
+ "D": 2048,
+ "seed": 103,
+ "tolcap": 0.02,
+ "plain": false,
+ "C_rel_error": 2.630265385432394e-06,
+ "rank": 200,
+ "tol": 0.0001,
+ "found_per_tol": {
+  "1e-05": 194,
+  "0.0001": 6
+ },
+ "trials": 371,
+ "stale": 42,
+ "failed": 129,
+ "workers": 6,
+ "left": 0,
+ "seconds": 120.2,
+ "sum_residual": 1.1268542741323202e-08,
+ "noise_level": 2.4102323711992984e-09,
+ "stop": "rank exhausted",
+ "correct": 200,
+ "wrong": 0,
+ "median_err": 3.6674898068719085e-08,
+ "max_err": 1.3768759849364557e-06
+}

@@ -1,0 +1,1 @@
+fresh_102.npz g 0.1 whiten cap 0.02 Cerr 3.4e-04 CORRECT 156 WRONG 9 med 1.5e-03 max 7.2e-01 {'rank': 200, 'tol': 0.01, 'left': 35, 'seconds': 573.3, 'stop': 'failure streak', 'sum_residual': 0.03191812503324929, 'noise_level': 5.9404112487507076e-08, 'trials': 1105} {'0.0001': 32, '0.001': 93, '0.01': 40}

@@ -1,0 +1,1 @@
+base_acilmax_1kelas_n200_g10_tol0.02.npz g 1.0 white cap 0.02 Cerr 2.2e-05 CORRECT 200 WRONG 0 med 2.5e-06 max 4.0e-04 {'rank': 200, 'tol': 0.001, 'left': 0, 'seconds': 195.5, 'stop': 'rank exhausted', 'sum_residual': 4.3900984044574295e-07, 'noise_level': 4.620206840713074e-09, 'trials': 504} {'1e-05': 178, '0.0001': 16, '0.001': 6}

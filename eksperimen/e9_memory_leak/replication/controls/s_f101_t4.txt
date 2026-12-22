@@ -1,0 +1,3 @@
+live f101_t4.npz 0.02 1 106s right,wrong (1, 0) rank left 188 {'lp_calls': 1, 'via_lp': 0, 'via_sla': 1, 'rej_sla': 0, 'rej_span': 0}
+live f101_t4.npz 0.02 1 535s right,wrong (1, 1) rank left 187 {'lp_calls': 2, 'via_lp': 0, 'via_sla': 2, 'rej_sla': 0, 'rej_span': 0}
+live f101_t4.npz 0.02 1 665s right,wrong (2, 1) rank left 186 {'lp_calls': 3, 'via_lp': 0, 'via_sla': 3, 'rej_sla': 0, 'rej_span': 0}

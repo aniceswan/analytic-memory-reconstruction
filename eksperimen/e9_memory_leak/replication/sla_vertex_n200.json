@@ -1,0 +1,16 @@
+{
+ "n": 200,
+ "init": "vertex",
+ "trials": 6,
+ "asked": 60,
+ "true": 0,
+ "wrong": 0,
+ "rate": 0.0,
+ "ci95": [
+  0.0,
+  0.3903430336530645
+ ],
+ "phases": 5,
+ "trial_seconds": 458.23591880003613,
+ "seconds": 1200.1
+}

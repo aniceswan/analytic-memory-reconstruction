@@ -1,0 +1,1 @@
+{"case": "hundred500_f64", "n": 500, "classes": 100, "seed": 9, "d": 512, "M": 5000, "precision": "f64", "tol": 1e-06, "rank": 500, "accepted": 18, "correct": 18, "max_err": 9.640330488934967e-13, "median_err": 3.664897177377351e-14, "seconds": 7213.8, "left": 482, "lps": 272, "rejected": 254, "wrong": 0}

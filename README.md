@@ -85,7 +85,7 @@ space opens, and the span alone no longer pins the samples down.
 </picture>
 
 > [!TIP]
-> **The verification tolerance, not the memory, decides the outcome.** A wrong candidate poisons the deflation and the errors cascade, so a tight tolerance that rejects it early gets **200/200 with 0 wrong**. Four more random phases give the same result.
+> **The verification tolerance, not the memory, decides the outcome.** A wrong candidate poisons the deflation and the errors cascade, so a tight tolerance that rejects it early gets **200/200 with 0 wrong**. Four more random phases give the same result. How tight is tight enough depends on the copy of the memory: recomputed on a laptop, the same phase needs a cap of 0.005 or less, and two of three phases with a newly trained backbone need the whitened version ([`whitened_peel.py`](eksperimen/e9_memory_leak/whitened_peel.py)).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/chart-gamma-dark.png">
@@ -121,6 +121,12 @@ space opens, and the span alone no longer pins the samples down.
 | Pixel-space ACIL, float64 / float32 | n = 100 | 99/100 (92/100 with other library versions) · 0/100 (float32 rounding hides everything) |
 | ACIL embeddings, τ_max ≤ 0.05, γ ≥ 1 | 1 or 5 classes, n = 200 | **200/200, 0 wrong**, median error 1.6–7.1·10⁻⁵ |
 | ACIL, γ = 0.1 / 0.01 / 0.001, n known | n = 200 | 197 / 197 / 183 of 200 |
+| ACIL, new backbone, buffer and images each time, whitened | γ = 10, nine phases of 200 | **200/200, 0 wrong** in all nine |
+| whitened, γ = 1 | the phase of Table I and three new ones | 200, 200, 199, 199, 0 wrong |
+| whitened, γ = 0.1, n known | the phase of Table I and three new ones | 199, 199, 156, 153 (0, 0, 9, 14 wrong): varies with the phase |
+| ACIL's published settings (ResNet-32 features, buffer 8192, γ = 0.1) | CIFAR-100, n = 50 | **50/50, 0 wrong** |
+| STSA client upload, float32 | n = 20 to 200, six uploads | 668/670, 0 wrong |
+| STSA client upload, float32, default client size | n = 500 and n = 1000 | **500/500 and 1000/1000**, 0 wrong |
 | Membership, null-space score | 60 000 candidates | all 200 members ranked first (γ ≥ 1), gap 45–360× |
 | Noise, σ = 10⁻³ | client, n = 50 | reconstruction 0–3 · membership 41/50 · accuracy 83.8 % |
 | Capacity | d = 196, D = 512 | full column rank up to n* = 316 without dead neurons, lost at 317 |

@@ -235,13 +235,13 @@ def fig_stsa():
                 label="nearest other photo" if r is order[0] else None, zorder=3)
         ax.plot([r["n"], r["n"]], [r["max_err"], r["margin_min"]], color="#d7d9dc", lw=3, zorder=1)
     ax.set_yscale("log"); ax.set_xscale("log")
-    ax.set_xticks([3, 20, 50, 100, 200]); ax.set_xticklabels(["3", "20", "50", "100", "200"]); ax.minorticks_off()
+    ax.set_xticks([3, 20, 50, 100, 200, 500, 1000]); ax.set_xticklabels(["3", "20", "50", "100", "200", "500", "1000"]); ax.minorticks_off()
     ax.set_ylim(3e-16, 5)
     ax.set_xlabel("Private photos uploaded in the matrix $n$   ($d = 512$, $D = 5000$)")
     ax.set_ylabel("Relative distance")
     ax.set_title("Recovery error sits far below the gap to any other photo, so every match is certain",
                  fontsize=6.6, pad=4)
-    ax.legend(loc="center left", bbox_to_anchor=(0.115, 0.55), fontsize=6.0, handlelength=1.3,
+    ax.legend(loc="lower left", bbox_to_anchor=(0.09, 0.02), fontsize=6.0, handlelength=1.3,
               labelspacing=0.3, borderpad=0.3)
     fig.savefig(os.path.join(OUT, "fig_stsa.png")); plt.close(fig)
 

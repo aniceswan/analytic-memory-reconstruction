@@ -1,0 +1,19 @@
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:37: RuntimeWarning: overflow encountered in divide
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:37: RuntimeWarning: invalid value encountered in matmul
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:37: RuntimeWarning: overflow encountered in divide
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:37: RuntimeWarning: invalid value encountered in matmul
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:37: RuntimeWarning: overflow encountered in divide
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:37: RuntimeWarning: invalid value encountered in matmul
+  t = M.T @ ((rc - z * rp) / s) - rd
+END f103_t4.npz plain cap 0.02 seed 1 RIGHT,WRONG (191, 6) {'rank': 200, 'tol': 0.02, 'trials': 503, 'stale': 2, 'none': 304, 'rej_span': 0, 'rej_cert': 0, 'via_lp': 0, 'via_sla': 197, 'workers': 3, 'sum_residual': 0.003918997642800451, 'noise_level': 3.816963011821604e-08, 'left': 3, 'seconds': 147.5, 'trial_seconds': 0.25991249084472656, 'fails_at_end': 300, 'stop': 'failure streak'}

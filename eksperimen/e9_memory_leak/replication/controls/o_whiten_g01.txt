@@ -1,0 +1,13 @@
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:37: RuntimeWarning: overflow encountered in divide
+  t = M.T @ ((rc - z * rp) / s) - rd
+ipm.py:37: RuntimeWarning: invalid value encountered in matmul
+  t = M.T @ ((rc - z * rp) / s) - rd
+base_acilmax_1kelas_n200_g10_tol0.02.npz g 0.1 whiten cap 0.02 Cerr 1.4e-04 CORRECT 199 WRONG 0 med 1.9e-05 max 6.4e-03 {'rank': 200, 'tol': 0.01, 'left': 1, 'seconds': 500.1, 'stop': 'time limit', 'sum_residual': 2.786481451013749e-05, 'noise_level': 8.048569242444431e-10, 'trials': 1322} {'1e-05': 129, '0.0001': 45, '0.001': 23, '0.01': 2}

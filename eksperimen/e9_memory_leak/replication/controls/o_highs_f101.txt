@@ -1,0 +1,1 @@
+fresh_101.npz g 10.0 highs cap 0.02 Cerr 8.6e-06 CORRECT 47 WRONG 59 med 1.6e-01 max 7.0e-01 {'rank': 149, 'tol': 0.02, 'left': 43, 'seconds': 1045.3, 'stop': 'failure streak', 'sum_residual': 0.04946645639669084, 'noise_level': 4.9454875823352094e-06, 'trials': 426} None

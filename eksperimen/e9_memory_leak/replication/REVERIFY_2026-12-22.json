@@ -1,0 +1,223 @@
+{
+ "generated": "2026-12-22",
+ "note": "Independent re-verification on the laptop (AMD Ryzen AI 9 365, 20 threads). All numbers recomputed from fresh draws; see replication/*.json and external/stsa_public_*.json.",
+ "acil_fmnist_g10_whitened_1class": [
+  {
+   "seed": 101,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 6.412880221897064e-06,
+   "tol_final": 1e-05,
+   "sec": 147.8
+  },
+  {
+   "seed": 102,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.5508136069407852e-06,
+   "tol_final": 1e-05,
+   "sec": 162.3
+  },
+  {
+   "seed": 103,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 5.399271863637344e-07,
+   "tol_final": 1e-05,
+   "sec": 133.6
+  },
+  {
+   "seed": 104,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.1391031269142867e-06,
+   "tol_final": 1e-05,
+   "sec": 125.5
+  },
+  {
+   "seed": 105,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 3.297623267320792e-06,
+   "tol_final": 1e-05,
+   "sec": 140.7
+  },
+  {
+   "seed": 106,
+   "rank": 200,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.023927219968829e-06,
+   "tol_final": 1e-05,
+   "sec": 109.5
+  }
+ ],
+ "acil_fmnist_g10_whitened_5class": [
+  {
+   "seed": 101,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.1491105685163461e-05
+  },
+  {
+   "seed": 102,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.469379412952952e-06
+  },
+  {
+   "seed": 103,
+   "correct": 200,
+   "wrong": 0,
+   "max_err": 1.3768759849364557e-06
+  }
+ ],
+ "acil_fmnist_g0.1_whitened": [
+  {
+   "seed": 101,
+   "rank": 147,
+   "correct": 40,
+   "wrong": 33,
+   "note": "rank is the number of eigenvalues above the rounding floor; the phase itself has rank 200. With known n the same method finds 153 (seed 101) and 156 (seed 102), see controls/"
+  },
+  {
+   "seed": 102,
+   "rank": 154,
+   "correct": 33,
+   "wrong": 39,
+   "note": "rank is the number of eigenvalues above the rounding floor; the phase itself has rank 200. With known n the same method finds 153 (seed 101) and 156 (seed 102), see controls/"
+  }
+ ],
+ "acil_fmnist_g10_plain_newdraws_contrast": [
+  {
+   "seed": 101,
+   "rank": 187,
+   "tolcap": 0.002,
+   "correct": 137,
+   "wrong": 3
+  },
+  {
+   "seed": 101,
+   "rank": 187,
+   "tolcap": 0.02,
+   "correct": 135,
+   "wrong": 34
+  },
+  {
+   "seed": 102,
+   "rank": 180,
+   "tolcap": 0.002,
+   "correct": 46,
+   "wrong": 0
+  },
+  {
+   "seed": 102,
+   "rank": 180,
+   "tolcap": 0.02,
+   "correct": 99,
+   "wrong": 55
+  },
+  {
+   "seed": 103,
+   "rank": 200,
+   "tolcap": 0.002,
+   "correct": 200,
+   "wrong": 0
+  },
+  {
+   "seed": 103,
+   "rank": 200,
+   "tolcap": 0.02,
+   "correct": 162,
+   "wrong": 21
+  },
+  {
+   "seed": 104,
+   "rank": 201,
+   "tolcap": 0.02,
+   "correct": 169,
+   "wrong": 23
+  }
+ ],
+ "stsa_public_start_n500": {
+  "correct": 500,
+  "wrong": 0,
+  "of": 500,
+  "max_err": 4.512519341238602e-06,
+  "prec": "f32",
+  "sec": 345.5
+ },
+ "stsa_public_start_n1000": {
+  "correct": 1000,
+  "wrong": 0,
+  "of": 1000,
+  "max_err": 1.7075094787322907e-05,
+  "prec": "f32",
+  "sec": 5594.3
+ },
+ "stsa_public_start_n100_f64": {
+  "correct": 100,
+  "wrong": 0,
+  "of": 100,
+  "max_err": 1.0825541261239517e-12,
+  "prec": "f64",
+  "sec": 31.0
+ },
+ "sla_single_trial_rates": {
+  "vertex_n50": {
+   "true": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "wrong": 0
+  },
+  "vertex_n100": {
+   "true": 89,
+   "trials": 100,
+   "rate": 0.89,
+   "ci95": [
+    0.814,
+    0.937
+   ],
+   "wrong": 0
+  },
+  "vertex_n150": {
+   "true": 6,
+   "trials": 21,
+   "rate": 0.286,
+   "ci95": [
+    0.138,
+    0.5
+   ],
+   "wrong": 0
+  },
+  "vertex_n200": {
+   "true": 0,
+   "trials": 6,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.39
+   ],
+   "wrong": 0
+  },
+  "public_n200": {
+   "true": 18,
+   "trials": 31,
+   "rate": 0.581,
+   "ci95": [
+    0.408,
+    0.736
+   ],
+   "wrong": 0
+  }
+ }
+}

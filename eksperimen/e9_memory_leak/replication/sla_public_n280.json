@@ -1,0 +1,16 @@
+{
+ "n": 280,
+ "init": "public",
+ "trials": 8,
+ "asked": 60,
+ "true": 0,
+ "wrong": 0,
+ "rate": 0.0,
+ "ci95": [
+  0.0,
+  0.3244156195108769
+ ],
+ "phases": 5,
+ "trial_seconds": 232.35168594121933,
+ "seconds": 1200.1
+}

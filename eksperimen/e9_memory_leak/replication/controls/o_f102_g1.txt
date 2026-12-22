@@ -1,0 +1,9 @@
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+ipm.py:25: RuntimeWarning: overflow encountered in divide
+  d = z / s
+fresh_102.npz g 1.0 white cap 0.02 Cerr 5.9e-05 CORRECT 199 WRONG 0 med 2.8e-05 max 1.5e-03 {'rank': 200, 'tol': 0.01, 'left': 1, 'seconds': 396.4, 'stop': 'failure streak', 'sum_residual': 0.00011235324478837325, 'noise_level': 4.634248557976394e-08, 'trials': 938} {'1e-05': 78, '0.0001': 105, '0.001': 15, '0.01': 1}
