@@ -77,6 +77,7 @@ Four more random phases (two 1-class and one 5-class at γ = 10, one 1-class at 
 | [`fill_readme.py`](fill_readme.py) | Rebuilds the result tables of `RESULTS_LOG.md` from the JSON files. |
 | [`identifiability_check.py`](identifiability_check.py) | Why σ_min is zero at n = 316: dead neurons, not the count itself. |
 | [`whitened_peel.py`](whitened_peel.py) | The peeling attack for inverse memories in the coordinates R₀φ(x), which avoids amplifying the rounding error. |
+| [`whitened_pixels.py`](whitened_pixels.py) | The whitened attack on the pixel-space ACIL memory: 99 of 100 images from float32 inverses. |
 | [`parallel_peel.py`](parallel_peel.py), [`ipm.py`](ipm.py) | The fast variant: parallel trials and a dense interior-point LP solver. |
 | [`replicate_acil.py`](replicate_acil.py), [`replicate_noise.py`](replicate_noise.py), [`sla_trials.py`](sla_trials.py) | New random draws: ACIL phases (also CIFAR-100 with ACIL's published settings), noise, single SLA trials. |
 | [`replication/`](replication/) | Their results. `controls/` holds the runs that separate tolerance, rounding and solver. |

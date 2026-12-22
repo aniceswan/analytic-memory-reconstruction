@@ -118,17 +118,21 @@ space opens, and the span alone no longer pins the samples down.
 | Experiment | Setting | Result |
 |---|---|---|
 | Direct memory C = ΦᵀΦ | d = 784, D = 4096, n = 100 | **100/100**, max relative error 1.0·10⁻¹², 73 s |
-| Pixel-space ACIL, float64 / float32 | n = 100 | 99/100 (92/100 with other library versions) · 0/100 (float32 rounding hides everything) |
+| Pixel-space ACIL, float64 / float32 | n = 100 | 99/100 (92/100 with other library versions) · float32: 0/100 with Algorithm 1 as written, **99/100, 0 wrong** with the whitened version (two runs) |
 | ACIL embeddings, τ_max ≤ 0.05, γ ≥ 1 | 1 or 5 classes, n = 200 | **200/200, 0 wrong**, median error 1.6–7.1·10⁻⁵ |
 | ACIL, γ = 0.1 / 0.01 / 0.001, n known | n = 200 | 197 / 197 / 183 of 200 |
 | ACIL, six newly trained backbones and buffers, whitened | γ = 10, nine phases of 200 | **200/200, 0 wrong** in all nine |
 | whitened, γ = 1 | the phase of Table I and three new ones | 200, 200, 199, 199, 0 wrong |
 | whitened, γ = 0.1, n known | the phase of Table I and three new ones | 199, 199, 156, 153 (0, 0, 9, 14 wrong): varies with the phase |
+| whitened, both inverses stored in float32, γ = 10, n unknown | the phase of Table I and three new ones | 196, 196, 200, 192, 0 wrong |
 | ACIL's published settings (ResNet-32 features, buffer 8192, γ = 0.1) | CIFAR-100, n = 50 | **50/50, 0 wrong** |
 | STSA client upload, float32 | n = 20 to 200, six uploads | 668/670, 0 wrong |
 | STSA client upload, float32, default client size | n = 500 and n = 1000 | **500/500 and 1000/1000**, 0 wrong |
 | Same setting, photos drawn uniformly from all 50,000 | n = 200, one draw | 200/200, 0 wrong |
 | Same setting, random vectors instead of photo features (uniform, Gaussian) | n = 200, one draw each | 200/200, 0 wrong |
+| Same setting, chest X-rays (MedMNIST+, 64 px) | four uploads of 200, two of 500, one of 1000 | every distinct image, 0 wrong |
+| Sum of five STSA uploads (secure aggregation), membership only | 5000 photos, past the capacity of 4488 | AUC 1.0 for exact copies |
+| Membership from recovered vectors, altered copies | uploads of 1000 | AUC ≥ 0.998 (JPEG 95, +5 % brightness, 1-pixel shift) · 0.92–0.95 (JPEG 75) |
 | Membership, null-space score | 60 000 candidates | all 200 members ranked first (γ ≥ 1), gap 45–360× |
 | Noise, σ = 10⁻³ | client, n = 50 | reconstruction 0–3 · membership 41/50 · accuracy 83.8 % |
 | Capacity | d = 196, D = 512 | full column rank up to n* = 316 without dead neurons, lost at 317 |
@@ -202,7 +206,7 @@ embeddings is the right image. Inverting the backbone was not tested.
 
 1. Do not release per-phase or per-client memories: one memory of more than D − d samples is not identifiable.
 2. Use noise calibrated for differential privacy.
-3. Do not rely on float32 storage or a small γ. They only slow the attack down.
+3. Do not rely on float32 storage or a small γ. Float32 stops only the unwhitened attack: the whitened one gets 99 of 100 images from the same memory.
 </details>
 
 <br>

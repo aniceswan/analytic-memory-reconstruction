@@ -13,3 +13,4 @@ the path and the arrays written by `mk.py` and `mem.py`; `y.npy` holds the Fashi
 | `o_*.txt` | runs of `t.py`: `highs` = simplex solver, `plain` = fast variant, `white*` = whitened, `f101` to `f103` = new phases |
 | `p_*.txt` | tolerance sweep without whitening: memory, mode, cap, seed. `t1`, `t2`, `t4` = BLAS threads when the memory was built |
 | `s_*.txt` | the sequential code of the paper on the same memories, stopped early: a few samples only, no result |
+| `par32.py`, `float32_*.json` | the whitened attack when both inverses are stored in float32: 192 to 200 of 200, 0 wrong (`known` = n given: 171 and 176) |

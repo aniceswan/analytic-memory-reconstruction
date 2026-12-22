@@ -1,7 +1,7 @@
 """Is the attack tied to photos of one kind? The STSA setting of stsa_public.py with other private data:
 photo = n photos drawn uniformly from all 50,000 training photos, gauss / unif = random vectors that are not photos,
-mixed = half of the pool replaced by random vectors. For random data the public start is a fresh draw from the same law.
-python3 stsa_random.py <n> 1 <seed> <f32|f64> <workers> <budget_s> <photo|gauss|unif|mixed>   (the second argument is unused)"""
+mixed = half of the pool replaced by random vectors, pneu / chest = chest X-rays. For random data the public start is a fresh draw from the same law.
+python3 stsa_random.py <n> 1 <seed> <f32|f64> <workers> <budget_s> <photo|gauss|unif|mixed|pneu|chest>   (the second argument is unused)"""
 import os, sys, json, time, tempfile
 import multiprocessing as mp
 import numpy as np
@@ -43,8 +43,10 @@ if __name__ == "__main__":
     r = np.random.default_rng(seed)
     if kind == "gauss": E = r.standard_normal((50000, 512)); pub = r.standard_normal((2000, 512))
     if kind == "unif": E = r.random((50000, 512)); pub = r.random((2000, 512))
+    if kind in ("pneu", "chest"):                                            # chest X-rays, from real_xray_feats.py
+        E = np.concatenate([np.load(f"{B}/emb_{kind}_{i}.npy", allow_pickle=False) for i in range(4)]).astype(float); q = dict(pneu=4708, chest=20000)[kind]; E, pub = E[:q], E[q:]
     if kind == "mixed": E[25000:] = np.abs(r.standard_normal((25000, 512))) * np.linalg.norm(E, axis=1).mean() / 512 ** .5
-    ph = r.choice(50000, n, replace=False); print(kind, "classes hit", len(set(y[ph].tolist())) if kind == "photo" else "-")
+    ph = r.choice(len(E), n, replace=False); print(kind, "classes hit", len(set(y[ph].tolist())) if kind == "photo" else "-")
     P = np.random.default_rng(100 + seed).standard_normal((512, 5000)); Phi = np.maximum(E[ph] @ P, 0)
     if prec == "f32": p = Phi.astype(np.float32); G = (p.T @ p).astype(float); G = (G + G.T) / 2
     else: G = Phi.T @ Phi
@@ -74,10 +76,13 @@ if __name__ == "__main__":
                     if ver % 25 == 0: print(f"  {ver}/{r0} {time.time() - t0:.0f}s trials {st['trials']}", flush=True)
                 if not new: time.sleep(.01)
             pool.terminate()
-    F = np.array(found); nn = ((F ** 2).sum(1)[:, None] + (E ** 2).sum(1)[None] - 2 * F @ E.T).argmin(1); ok = len(set(nn[np.isin(nn, ph)].tolist()))
-    e = np.linalg.norm(F - E[nn], axis=1) / np.linalg.norm(E[nn], axis=1); H = np.maximum(F @ P, 0)
-    row = dict(case=f"random_{kind}_n{n}_{prec}_s{seed}", data=kind, n=n, seed=seed, d=512, M=5000, precision=prec, tol=tol, rank=r0, accepted=len(F), correct=ok, wrong=len(F) - ok,
-               median_err=float(np.median(e)), max_err=float(e.max()), left=int(V.shape[1]), seconds=round(time.time() - t0, 1), workers=workers, objective="fresh draw from the same law" if kind in ("gauss", "unif") else "public CIFAR-100 test photo",
+    F = np.array(found); nn = ((F ** 2).sum(1)[:, None] + (E ** 2).sum(1)[None] - 2 * F @ E.T).argmin(1); H = np.maximum(F @ P, 0)
+    nr = (E ** 2).sum(1); tw = nr[ph][:, None] + nr[None] - 2 * E[ph] @ E.T < 1e-10 * nr[ph][:, None]      # pool photos identical to a private one
+    own = np.where(tw.any(0), tw.argmax(0), -1); hit = own[nn]; ok = len(set(hit[hit >= 0].tolist())); distinct = len(set(own[ph].tolist()))
+    mult = np.sqrt(np.maximum(np.bincount(own[ph], minlength=n)[hit], 1)); T = E[nn] * mult[:, None]        # m identical private photos leave one vector sqrt(m) f
+    e = np.linalg.norm(F - T, axis=1) / np.linalg.norm(T, axis=1); np.savez(f"{B}/controls/real/found_{kind}_n{n}_s{seed}.npz", found=F, ids=ph, nn=nn) if kind in ("pneu", "chest") else None
+    row = dict(case=f"random_{kind}_n{n}_{prec}_s{seed}", data=kind, n=n, seed=seed, d=512, M=5000, precision=prec, tol=tol, rank=r0, distinct_private=distinct, twins_in_pool=int(tw.sum() - n), accepted=len(F), correct=ok, wrong=len(F) - ok,
+               median_err=float(np.median(e)), max_err=float(e.max()), left=int(V.shape[1]), seconds=round(time.time() - t0, 1), workers=workers, objective=dict(gauss="fresh draw from the same law", unif="fresh draw from the same law", pneu="public PneumoniaMNIST test image", chest="public ChestMNIST test image").get(kind, "public CIFAR-100 test photo"),
                sum_residual=float(np.linalg.norm(G - H.T @ H) / np.linalg.norm(lam)), noise_level=noise, **st)
     D = ((F ** 2).sum(1)[:, None] + (E[ph] ** 2).sum(1)[None] - 2 * F @ E[ph].T); print(kind, "without any candidate pool: private vectors recovered within 1e-3:", int((np.sqrt(np.maximum(D, 0).min(0)) / np.linalg.norm(E[ph], axis=1) < 1e-3).sum()), "of", n)
-    json.dump(row, open(f"{HERE}/rand_{kind}_n{n}_s{seed}.json", "w")); print(json.dumps({q: row[q] for q in ("n", "rank", "accepted", "correct", "wrong", "median_err", "max_err", "left", "seconds")}))
+    json.dump(row, open(f"{HERE}/rand_{kind}_n{n}_s{seed}.json", "w")); print(json.dumps({q: row[q] for q in ("n", "rank", "distinct_private", "twins_in_pool", "accepted", "correct", "wrong", "median_err", "max_err", "left", "seconds")}))

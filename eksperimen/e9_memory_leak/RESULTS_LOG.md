@@ -85,7 +85,7 @@ Lihat `figures/e9_phase_transition.png`.
 ΔA = R_k⁻¹ − R_{k−1}⁻¹ dihitung lewat Cholesky-solve: ΔA = R_k⁻¹(R_{k−1} − R_k)R_{k−1}⁻¹.
 - **(a) Fitur ruang piksel** (dengan bias, D = 4096; basis 30.000 citra kelas 0–4; fase 100 citra kelas 5–9; cond(A₀+γI) = 5.3·10⁶):
   - R disimpan **float64**: galat ΔA 1.9·10⁻⁸ → **99/100 pulih** (galat ≤ 1.6·10⁻⁷).
-  - R disimpan **float32**: galat ΔA 8.8·10⁻² → **0/100** (rank terdeteksi 2085, bukan 100).
+  - R disimpan **float32**: galat ΔA 8.8·10⁻² → **0/100** dengan Algoritma 1 polos (rank terdeteksi 2085, bukan 100). Versi *whitened* (`whitened_pixels.py`) pada memori yang sama membaca rank tepat 100 → **99/100, nol salah** dalam dua run (galat maks 4.9·10⁻⁷).
 - **(b) Setia arsitektur ACIL** (backbone MLP terlatih dibekukan → embedding 64-d ≥ 0 → buffer ReLU(W_feᵀf) **tanpa bias**, W_fe ~ N(0,1), D = 2048, R float64; γ lihat tabel). Yang dipulihkan adalah **embedding**. "Re-identifikasi" berarti tetangga terdekat dari embedding hasil rekonstruksi, di antara **seluruh 60.000** embedding data latih, adalah citra privat yang benar:
 
   | fase | n | γ | λ_min/λ_max ΔA | galat ΔA | η | bocor < 1% | bocor < 10% | re-identifikasi | waktu (batas 12–15 menit) |
