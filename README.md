@@ -121,7 +121,7 @@ space opens, and the span alone no longer pins the samples down.
 | Pixel-space ACIL, float64 / float32 | n = 100 | 99/100 (92/100 with other library versions) · 0/100 (float32 rounding hides everything) |
 | ACIL embeddings, τ_max ≤ 0.05, γ ≥ 1 | 1 or 5 classes, n = 200 | **200/200, 0 wrong**, median error 1.6–7.1·10⁻⁵ |
 | ACIL, γ = 0.1 / 0.01 / 0.001, n known | n = 200 | 197 / 197 / 183 of 200 |
-| ACIL, new backbone, buffer and images each time, whitened | γ = 10, nine phases of 200 | **200/200, 0 wrong** in all nine |
+| ACIL, six newly trained backbones and buffers, whitened | γ = 10, nine phases of 200 | **200/200, 0 wrong** in all nine |
 | whitened, γ = 1 | the phase of Table I and three new ones | 200, 200, 199, 199, 0 wrong |
 | whitened, γ = 0.1, n known | the phase of Table I and three new ones | 199, 199, 156, 153 (0, 0, 9, 14 wrong): varies with the phase |
 | ACIL's published settings (ResNet-32 features, buffer 8192, γ = 0.1) | CIFAR-100, n = 50 | **50/50, 0 wrong** |
