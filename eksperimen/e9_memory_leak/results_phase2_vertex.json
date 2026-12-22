@@ -1,0 +1,23 @@
+[
+  {
+    "n": 100,
+    "recovered": 100,
+    "verified": 100,
+    "wrong_verified": 0,
+    "max_err_exact": 7.753529038585435e-10,
+    "median_err": 4.342145367511974e-11,
+    "rank": 100,
+    "lp_calls": 230,
+    "via_lp": 47,
+    "via_sla": 53,
+    "rejected": 131,
+    "rej_sla": 34,
+    "rej_span": 97,
+    "rej_cert": 0,
+    "sla_calls": 87,
+    "sla_iters": 23.655172413793103,
+    "time": 1227.9583888053894,
+    "remaining_rank": 0,
+    "init": "vertex"
+  }
+]

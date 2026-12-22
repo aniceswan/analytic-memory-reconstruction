@@ -1,0 +1,17 @@
+{
+ "id": "ninalover/e9-noise-long2",
+ "title": "e9-noise-long2",
+ "code_file": "run_kaggle.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "ninalover/e9-memory-leak-code"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

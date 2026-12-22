@@ -1,0 +1,2 @@
+   25/50 (6303s, lp 0, sla 25)
+{"sigma_rel": 0.0003, "tol": 0.04, "rank": "known_n", "verified": 45, "time": 13657.12114739418, "remaining_rank": 5, "rej_sla": 1097, "rej_span": 38, "benar": 38, "duplikat": 1, "salah": 6, "n_err_lt_1e1": 17, "median_err": 0.11975022815795423}

@@ -1,0 +1,1 @@
+mulai {"config": "1kelas_n200", "gamma": 0.001, "n": 200, "mode": "known_n", "tol": 0.05, "max_fail": 300, "budget": 43200.0, "rank_used": 200, "rank_weyl": 26, "floor_rel": 0.0001265151000644753, "dA_rel_error": 0.002154987950849642, "kaggle_dA_rel_error": 7.483577609456929e-05, "threads": "2"}

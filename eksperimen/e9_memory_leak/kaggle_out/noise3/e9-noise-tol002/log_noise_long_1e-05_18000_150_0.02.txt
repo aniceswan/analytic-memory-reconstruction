@@ -1,0 +1,3 @@
+   25/50 (4183s, lp 0, sla 25)
+   50/50 (4872s, lp 1, sla 49)
+noise_long {'sigma_rel': 1e-05, 'budget': 18000.0, 'max_fail': 150, 'tolcap': 0.02, 'rank_est': 50, 'eta': 0.02608376077186656, 'tol': 0.02, 'verified': 50, 'time': 4872.245498657227, 'stop': 'selesai (rank habis)', 'remaining_rank': 0, 'rej_sla': 44, 'rej_span': 0, 'rej_cert': 0, 'n_err_lt_1e6': 0, 'n_err_lt_1e2': 50, 'n_err_lt_1e1': 50, 'wrong_gt_1e1': 0, 'median_err': 0.0014041879472013964, 'cand_benar': 50, 'cand_duplikat': 0, 'cand_salah': 0}

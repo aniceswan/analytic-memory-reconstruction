@@ -1,0 +1,227 @@
+[
+ {
+  "run": "5kelas-g10",
+  "config": "5kelas_n200",
+  "gamma": 10.0,
+  "tol": 0.2,
+  "n": 200,
+  "pool": 60000,
+  "pool_free": {
+   "auc": 0.9308724832214765,
+   "resid_benar_med": 0.0009497118594214088,
+   "resid_tidak_med": 0.008009072223350825,
+   "lt_0.001": {
+    "diterima": 75,
+    "benar": 75,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.003": {
+    "diterima": 118,
+    "benar": 115,
+    "salah": 3,
+    "duplikat": 0
+   },
+   "lt_0.01": {
+    "diterima": 174,
+    "benar": 146,
+    "salah": 28,
+    "duplikat": 0
+   }
+  },
+  "member": {
+   "auc": 1.0,
+   "k": 200,
+   "members_in_top_k": 200,
+   "prec_at_k": 1.0,
+   "member_max": 2.4529049454514287e-05,
+   "member_med": 2.439608072799854e-06,
+   "nonmember_min": 0.008825680595943897,
+   "nonmember_below_member_max": 0,
+   "rank": 200,
+   "prec_at_rank": 1.0,
+   "duplikat_persis": 0
+  },
+  "time": 4.400386095046997
+ },
+ {
+  "run": "1kelas-g10",
+  "config": "1kelas_n200",
+  "gamma": 10.0,
+  "tol": 0.2,
+  "n": 200,
+  "pool": 60000,
+  "pool_free": {
+   "auc": 0.9184397163120568,
+   "resid_benar_med": 0.0033546550804728144,
+   "resid_tidak_med": 0.012226408379475417,
+   "lt_0.001": {
+    "diterima": 15,
+    "benar": 15,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.003": {
+    "diterima": 65,
+    "benar": 64,
+    "salah": 1,
+    "duplikat": 0
+   },
+   "lt_0.01": {
+    "diterima": 144,
+    "benar": 130,
+    "salah": 13,
+    "duplikat": 1
+   }
+  },
+  "member": {
+   "auc": 1.0,
+   "k": 200,
+   "members_in_top_k": 200,
+   "prec_at_k": 1.0,
+   "member_max": 7.184418413050873e-05,
+   "member_med": 1.2562278698952218e-05,
+   "nonmember_min": 0.014160316983039326,
+   "nonmember_below_member_max": 0,
+   "rank": 200,
+   "prec_at_rank": 1.0,
+   "duplikat_persis": 0
+  },
+  "time": 4.257959365844727
+ },
+ {
+  "run": "1kelas-g10-tol01",
+  "config": "1kelas_n200",
+  "gamma": 10.0,
+  "tol": 0.1,
+  "n": 200,
+  "pool": 60000,
+  "pool_free": {
+   "auc": 0.9564652371669915,
+   "resid_benar_med": 0.0022669500222353197,
+   "resid_tidak_med": 0.010963759035194979,
+   "lt_0.001": {
+    "diterima": 39,
+    "benar": 39,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.003": {
+    "diterima": 108,
+    "benar": 108,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.01": {
+    "diterima": 177,
+    "benar": 169,
+    "salah": 8,
+    "duplikat": 0
+   }
+  },
+  "member": {
+   "auc": 1.0,
+   "k": 200,
+   "members_in_top_k": 200,
+   "prec_at_k": 1.0,
+   "member_max": 7.184418413050873e-05,
+   "member_med": 1.2562278698952218e-05,
+   "nonmember_min": 0.014160316983039326,
+   "nonmember_below_member_max": 0,
+   "rank": 200,
+   "prec_at_rank": 1.0,
+   "duplikat_persis": 0
+  },
+  "time": 4.2468507289886475
+ },
+ {
+  "run": "1kelas-g1",
+  "config": "1kelas_n200",
+  "gamma": 1.0,
+  "tol": 0.2,
+  "n": 200,
+  "pool": 60000,
+  "pool_free": {
+   "auc": 0.894630192502533,
+   "resid_benar_med": 0.0032350573740034623,
+   "resid_tidak_med": 0.011242349020344006,
+   "lt_0.001": {
+    "diterima": 28,
+    "benar": 28,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.003": {
+    "diterima": 66,
+    "benar": 66,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.01": {
+    "diterima": 152,
+    "benar": 132,
+    "salah": 20,
+    "duplikat": 0
+   }
+  },
+  "member": {
+   "auc": 1.0,
+   "k": 200,
+   "members_in_top_k": 200,
+   "prec_at_k": 1.0,
+   "member_max": 0.00031620692947695843,
+   "member_med": 6.472149949682542e-05,
+   "nonmember_min": 0.01415920068779944,
+   "nonmember_below_member_max": 0,
+   "rank": 200,
+   "prec_at_rank": 1.0,
+   "duplikat_persis": 0
+  },
+  "time": 4.155146837234497
+ },
+ {
+  "run": "1kelas-g01",
+  "config": "1kelas_n200",
+  "gamma": 0.1,
+  "tol": 0.2,
+  "n": 200,
+  "pool": 60000,
+  "pool_free": {
+   "auc": 0.7639579878385848,
+   "resid_benar_med": 0.008820093746607006,
+   "resid_tidak_med": 0.014133682193396224,
+   "lt_0.001": {
+    "diterima": 1,
+    "benar": 1,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.003": {
+    "diterima": 4,
+    "benar": 4,
+    "salah": 0,
+    "duplikat": 0
+   },
+   "lt_0.01": {
+    "diterima": 44,
+    "benar": 38,
+    "salah": 6,
+    "duplikat": 0
+   }
+  },
+  "member": {
+   "auc": 0.9999857859531772,
+   "k": 200,
+   "members_in_top_k": 199,
+   "prec_at_k": 0.995,
+   "member_max": 0.02126509234532724,
+   "member_med": 0.009373774589371883,
+   "nonmember_min": 0.016514052827153666,
+   "nonmember_below_member_max": 170,
+   "rank": 154,
+   "prec_at_rank": 1.0,
+   "duplikat_persis": 0
+  },
+  "time": 4.2054643630981445
+ }
+]

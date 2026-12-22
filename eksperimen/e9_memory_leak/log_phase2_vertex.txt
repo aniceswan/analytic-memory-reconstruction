@@ -1,0 +1,5 @@
+   25/100 (718s, lp 0, sla 25)
+   50/100 (1186s, lp 0, sla 50)
+   75/100 (1228s, lp 22, sla 53)
+   100/100 (1228s, lp 47, sla 53)
+phase2 {'n': 100, 'recovered': 100, 'wrong_verified': 0, 'remaining_rank': 0, 'via_lp': 47, 'via_sla': 53, 'rejected': 131, 'time': 1227.9583888053894}

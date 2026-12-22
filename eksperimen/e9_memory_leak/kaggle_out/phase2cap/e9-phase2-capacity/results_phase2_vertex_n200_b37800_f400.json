@@ -1,0 +1,28 @@
+[
+  {
+    "n": 200,
+    "recovered": 0,
+    "verified": 0,
+    "wrong_verified": 0,
+    "max_err_exact": null,
+    "median_err": null,
+    "rank": 200,
+    "lp_calls": 168,
+    "via_lp": 0,
+    "via_sla": 0,
+    "rejected": 168,
+    "rej_sla": 168,
+    "rej_span": 0,
+    "rej_cert": 0,
+    "sla_calls": 168,
+    "sla_iters": 40.101190476190474,
+    "time": 37897.39262127876,
+    "session_time": 37897.39263129234,
+    "remaining_rank": 200,
+    "fails_at_end": 168,
+    "init": "vertex",
+    "budget": 37800.0,
+    "max_fail": 400,
+    "stop": "batas waktu"
+  }
+]

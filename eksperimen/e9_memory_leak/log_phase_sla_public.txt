@@ -1,0 +1,4 @@
+phase_sla public {'n': 100, 'true': 15, 'wrong': 0, 'failed': 0, 'distinct': 12, 't': 2.98113218943278}
+phase_sla public {'n': 200, 'true': 7, 'wrong': 0, 'failed': 8, 'distinct': 7, 't': 20.912280146280924}
+phase_sla public {'n': 250, 'true': 2, 'wrong': 0, 'failed': 13, 'distinct': 2, 't': 65.03702921867371}
+phase_sla public {'n': 280, 'true': 0, 'wrong': 0, 'failed': 15, 'distinct': 0, 't': 191.7251174767812}

@@ -1,0 +1,1 @@
+{"case": "apple3", "n": 3, "classes": 1, "seed": 0, "d": 512, "M": 5000, "precision": "f64", "tol": 1e-06, "rank": 3, "accepted": 3, "correct": 3, "max_err": 2.732117244655532e-15, "median_err": 2.5479369225309307e-15, "seconds": 24.4, "left": 0, "lps": 3, "rejected": 0, "wrong": 0}

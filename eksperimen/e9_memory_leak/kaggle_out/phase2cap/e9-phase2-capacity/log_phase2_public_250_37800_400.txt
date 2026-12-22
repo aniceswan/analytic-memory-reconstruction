@@ -1,0 +1,1 @@
+phase2 {'n': 250, 'recovered': 18, 'wrong_verified': 0, 'remaining_rank': 232, 'via_lp': 0, 'via_sla': 18, 'rejected': 140, 'time': 38108.600454092026, 'stop': 'batas waktu'}

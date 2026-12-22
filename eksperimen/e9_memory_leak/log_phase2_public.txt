@@ -1,0 +1,9 @@
+   25/200 (1183s, lp 0, sla 25)
+   50/200 (2352s, lp 0, sla 50)
+   75/200 (2674s, lp 0, sla 75)
+   100/200 (2823s, lp 0, sla 100)
+   125/200 (3005s, lp 0, sla 125)
+   150/200 (3102s, lp 2, sla 148)
+   175/200 (3132s, lp 16, sla 159)
+   200/200 (3133s, lp 41, sla 159)
+phase2 {'n': 200, 'recovered': 200, 'wrong_verified': 0, 'remaining_rank': 0, 'via_lp': 41, 'via_sla': 159, 'rejected': 57, 'time': 3132.7736909389496}

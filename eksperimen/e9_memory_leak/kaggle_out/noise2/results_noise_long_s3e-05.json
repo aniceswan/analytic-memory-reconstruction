@@ -1,0 +1,23 @@
+{
+  "sigma_rel": 3e-05,
+  "budget": 10800.0,
+  "max_fail": 60,
+  "rank_est": 50,
+  "eta": 0.07802135370178491,
+  "tol": 0.2,
+  "verified": 3,
+  "time": 4832.5266036987305,
+  "stop": "gagal beruntun",
+  "remaining_rank": 47,
+  "rej_sla": 99,
+  "rej_span": 0,
+  "rej_cert": 0,
+  "n_err_lt_1e6": 0,
+  "n_err_lt_1e2": 0,
+  "n_err_lt_1e1": 0,
+  "wrong_gt_1e1": 3,
+  "median_err": 0.5116643342649955,
+  "cand_benar": 1,
+  "cand_duplikat": 0,
+  "cand_salah": 2
+}

@@ -1,0 +1,31 @@
+{
+  "D": 2048,
+  "gamma": 10.0,
+  "cond": 877786089.014468,
+  "budget": 7200.0,
+  "rows": [
+    {
+      "config": "5kelas_n200",
+      "n": 200,
+      "dA_rel_error": 2.703608071941634e-06,
+      "true_lambda_ratio": 3.0470074811551744e-07,
+      "floor_rel": 3.525797505553005e-08,
+      "rank_weyl": 200,
+      "eta": 0.1156837136841055,
+      "tol": 0.2,
+      "verified": 192,
+      "exact": 0,
+      "lt_1pct": 103,
+      "lt_10pct": 164,
+      "reidentified": 165,
+      "median_err": 0.007494116511535694,
+      "time": 6310.128669500351,
+      "rej_sla": 0,
+      "rej_span": 60,
+      "rej_cert": 0,
+      "via_lp": 0,
+      "via_sla": 192,
+      "remaining_rank": 8
+    }
+  ]
+}

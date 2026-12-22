@@ -1,0 +1,10 @@
+{
+ "sigma_rel": 0.001,
+ "tol": 0.05,
+ "rank": "known_n",
+ "verified": 0,
+ "time": 5673.128923416138,
+ "remaining_rank": 50,
+ "rej_sla": 108,
+ "rej_span": 192
+}

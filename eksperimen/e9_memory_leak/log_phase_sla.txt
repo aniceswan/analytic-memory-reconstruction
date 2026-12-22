@@ -1,0 +1,4 @@
+phase_sla {'n': 50, 'true': 15, 'wrong': 0, 'failed': 0, 'distinct': 3, 't': 2.288628419240316}
+phase_sla {'n': 100, 'true': 13, 'wrong': 0, 'failed': 2, 'distinct': 4, 't': 11.66647162437439}
+phase_sla {'n': 150, 'true': 7, 'wrong': 0, 'failed': 8, 'distinct': 3, 't': 47.11615017255147}
+phase_sla {'n': 200, 'true': 0, 'wrong': 0, 'failed': 15, 'distinct': 0, 't': 48.63085052172343}

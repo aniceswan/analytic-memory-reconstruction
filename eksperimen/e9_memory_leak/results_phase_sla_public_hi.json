@@ -1,0 +1,28 @@
+[
+  {
+    "n": 330,
+    "K": 10,
+    "init": "public",
+    "true": 0,
+    "wrong": 0,
+    "failed": 10,
+    "distinct": 0,
+    "cert_true": [],
+    "cert_wrong": [],
+    "err_wrong": [],
+    "t": 97.79598135948181
+  },
+  {
+    "n": 360,
+    "K": 10,
+    "init": "public",
+    "true": 0,
+    "wrong": 0,
+    "failed": 10,
+    "distinct": 0,
+    "cert_true": [],
+    "cert_wrong": [],
+    "err_wrong": [],
+    "t": 25.50662319660187
+  }
+]

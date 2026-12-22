@@ -1,0 +1,81 @@
+{
+ "config": "1kelas_n200",
+ "gamma": 0.1,
+ "n": 200,
+ "src_tol": 0.1,
+ "tau": 0.003,
+ "tol2": 0.05,
+ "max_fail": 300,
+ "budget": 38700.0,
+ "rank_weyl": 143,
+ "pass1_sources": [
+  {
+   "file": "cands_acilmax_1kelas_n200_g0.1_tol0.1.npz",
+   "candidates": 121
+  },
+  {
+   "file": "cands_acilmax_1kelas_n200_g0.1.npz",
+   "candidates": 121
+  }
+ ],
+ "pass1_candidates": 242,
+ "rounds": [
+  {
+   "round": 1,
+   "candidates_in": 242,
+   "seeded": 3,
+   "skipped_dup": 2,
+   "new": 116,
+   "remaining_rank": 24,
+   "rej_sla": 320,
+   "rej_span": 13,
+   "time": 7639.5621790885925
+  },
+  {
+   "round": 2,
+   "candidates_in": 119,
+   "seeded": 4,
+   "skipped_dup": 0,
+   "new": 116,
+   "remaining_rank": 23,
+   "rej_sla": 317,
+   "rej_span": 0,
+   "time": 16066.968147993088
+  },
+  {
+   "round": 3,
+   "candidates_in": 120,
+   "seeded": 4,
+   "skipped_dup": 0,
+   "new": 115,
+   "remaining_rank": 24,
+   "rej_sla": 329,
+   "rej_span": 0,
+   "time": 23830.936098575592
+  },
+  {
+   "round": 4,
+   "candidates_in": 119,
+   "seeded": 4,
+   "skipped_dup": 0,
+   "new": 114,
+   "remaining_rank": 25,
+   "rej_sla": 370,
+   "rej_span": 2,
+   "time": 31821.059476614
+  }
+ ],
+ "verified": 118,
+ "time": 31821.05979037285,
+ "timed_out": false,
+ "cand_benar": 68,
+ "cand_duplikat": 0,
+ "cand_salah": 50,
+ "precision": 0.576271186440678,
+ "ratio_acc": 42,
+ "ratio_ok": 42,
+ "ratio_wrong": 0,
+ "lt_1pct": 8,
+ "lt_10pct": 44,
+ "median_err": 0.1558467935841655
+}

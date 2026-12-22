@@ -1,0 +1,9 @@
+[{"stream_name":"stdout","time":2.4841357,"data":"cpu: 4 args: ['acil_max', '1kelas_n200', '10', '300', '38700', '0.05']\n"}
+,{"stream_name":"stdout","time":13082.509187667,"data":"selesai, kode keluar: 0 menit: 218\n"}
+,{"stream_name":"stderr","time":13085.82340866,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13085.823461292,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":13086.310849705,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":13086.310893326,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13087.5159208,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13089.140581963,"data":"[NbConvertApp] Writing 283347 bytes to __results__.html\n"}
+]

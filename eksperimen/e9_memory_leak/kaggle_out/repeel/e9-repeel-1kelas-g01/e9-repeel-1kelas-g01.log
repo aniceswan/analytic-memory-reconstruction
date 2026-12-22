@@ -1,0 +1,9 @@
+[{"stream_name":"stdout","time":2.441230137,"data":"kandidat tahap 1 tersedia: ['/kaggle/input/notebooks/ninalover/e9-acilmax-1kelas-g01-tol01/cands_acilmax_1kelas_n200_g0.1_tol0.1.npz', '/kaggle/input/notebooks/ninalover/e9-acilmax-1kelas-g01/cands_acilmax_1kelas_n200_g0.1.npz']\n"}
+,{"stream_name":"stdout","time":31922.497335412,"data":"selesai, kode keluar: 0 menit: 532\n"}
+,{"stream_name":"stderr","time":31925.28871421,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":31925.288751879,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":31925.66065903,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":31925.660692319,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31926.557765347,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":31927.859200396,"data":"[NbConvertApp] Writing 282002 bytes to __results__.html\n"}
+]

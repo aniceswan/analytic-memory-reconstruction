@@ -1,0 +1,31 @@
+{
+  "note": "run.py acil, float64 part, rerun from a clean clone on the same laptop",
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "OMP_NUM_THREADS": 2,
+  "float64": {
+    "n": 100,
+    "recovered": 92,
+    "verified": 92,
+    "wrong_verified": 0,
+    "max_err_exact": 7.046111132872266e-08,
+    "median_err": 8.17022845481532e-09,
+    "rank": 100,
+    "lp_calls": 446,
+    "via_lp": 4,
+    "via_pals": 88,
+    "rejected": 354,
+    "pals_iters": 23.0625,
+    "time": 828.6293966770172,
+    "remaining_rank": 8,
+    "t_invert": 7.972325325012207,
+    "dA_rel_error": 1.7636188782168898e-08,
+    "err_quantiles": [
+      4.882523196478198e-10,
+      8.17022845481532e-09,
+      2.2215020557642758e-08,
+      7.046111132872266e-08
+    ]
+  }
+}

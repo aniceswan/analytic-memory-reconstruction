@@ -1,0 +1,12 @@
+phase {'n': 50, 'recovered': 50, 'wrong_verified': 0, 'remaining_rank': 0, 'sigma_min_oracle': 0.09987538801643994, 'time': 4.933200120925903}
+phase {'n': 100, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 100, 'sigma_min_oracle': 0.09092314792260975, 'time': 8.227461814880371}
+phase {'n': 150, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 150, 'sigma_min_oracle': 0.07276592125052678, 'time': 13.385878324508667}
+phase {'n': 200, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 200, 'sigma_min_oracle': 0.054706991495907444, 'time': 19.51835346221924}
+phase {'n': 250, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 250, 'sigma_min_oracle': 0.030882360865996602, 'time': 26.246445655822754}
+phase {'n': 280, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 280, 'sigma_min_oracle': 0.01527420033629237, 'time': 30.048834323883057}
+phase {'n': 300, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 300, 'sigma_min_oracle': 0.005402201079308611, 'time': 32.844558238983154}
+phase {'n': 316, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 316, 'sigma_min_oracle': 2.7552166982633082e-17, 'time': 34.9988169670105}
+phase {'n': 330, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 330, 'sigma_min_oracle': 0.0, 'time': 35.376808643341064}
+phase {'n': 360, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 360, 'sigma_min_oracle': 0.0, 'time': 44.86598062515259}
+phase {'n': 400, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 400, 'sigma_min_oracle': 0.0, 'time': 51.58599090576172}
+phase {'n': 450, 'recovered': 0, 'wrong_verified': 0, 'remaining_rank': 450, 'sigma_min_oracle': 0.0, 'time': 55.11837863922119}

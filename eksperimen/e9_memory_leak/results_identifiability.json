@@ -1,0 +1,884 @@
+[
+  {
+    "n": 280,
+    "seed": 1280,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.017035222049468536,
+    "draw": "paper"
+  },
+  {
+    "n": 300,
+    "seed": 1300,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.005151708070727443,
+    "draw": "paper"
+  },
+  {
+    "n": 316,
+    "seed": 1316,
+    "dead": 2,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 2.0527131452301983e-17,
+    "draw": "paper"
+  },
+  {
+    "n": 314,
+    "seed": 9000,
+    "dead": 2,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00041944933329129085,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9001,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0005110467457852955,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9002,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00026088603497626743,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9003,
+    "dead": 2,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00023052058419450832,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9004,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0005356113284910962,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9005,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.000849927428277575,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9006,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0003464308816985759,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9007,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00045319580158909733,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9008,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0005605377424099361,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9009,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0005039303280146268,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9010,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0004936248108685067,
+    "draw": "extra"
+  },
+  {
+    "n": 314,
+    "seed": 9011,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0006629935734565912,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9000,
+    "dead": 2,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 2.7362018527417182e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9001,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00041559936962498546,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9002,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00014463161203004334,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9003,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 4.100755268074106e-05,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9004,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00020851123799900672,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9005,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0005780708611679852,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9006,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00016751290281331773,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9007,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00011694002879833172,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9008,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00018863897758397897,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9009,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00045907833417692785,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9010,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.0006161199467856233,
+    "draw": "extra"
+  },
+  {
+    "n": 315,
+    "seed": 9011,
+    "dead": 1,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 6.225246925749064e-05,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9000,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 3.3408478480941584e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9001,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00017222508593068826,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9002,
+    "dead": 2,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 1.1220511029550997e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9003,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 8.843088903650257e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9004,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 3.346928020869129e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9005,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00045183674767705666,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9006,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 2.7971293543132515e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9007,
+    "dead": 2,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 2.7490025979166948e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9008,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 3.616493859094966e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9009,
+    "dead": 2,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 2.931321667628034e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9010,
+    "dead": 0,
+    "nullity": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lower_bound": 0,
+    "sigma_min": 0.00013560728981954417,
+    "draw": "extra"
+  },
+  {
+    "n": 316,
+    "seed": 9011,
+    "dead": 1,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 3.7650422734674105e-17,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9000,
+    "dead": 2,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9001,
+    "dead": 0,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9002,
+    "dead": 2,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9003,
+    "dead": 1,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9004,
+    "dead": 2,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9005,
+    "dead": 3,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 4,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9006,
+    "dead": 0,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9007,
+    "dead": 2,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9008,
+    "dead": 3,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 4,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9009,
+    "dead": 1,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9010,
+    "dead": 0,
+    "nullity": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower_bound": 1,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 317,
+    "seed": 9011,
+    "dead": 1,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9000,
+    "dead": 2,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 4,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9001,
+    "dead": 1,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9002,
+    "dead": 1,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9003,
+    "dead": 3,
+    "nullity": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "lower_bound": 5,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9004,
+    "dead": 2,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 4,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9005,
+    "dead": 0,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9006,
+    "dead": 0,
+    "nullity": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "lower_bound": 2,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9007,
+    "dead": 1,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9008,
+    "dead": 4,
+    "nullity": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "lower_bound": 6,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9009,
+    "dead": 1,
+    "nullity": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9010,
+    "dead": 2,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 4,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  },
+  {
+    "n": 318,
+    "seed": 9011,
+    "dead": 1,
+    "nullity": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "lower_bound": 3,
+    "sigma_min": 0.0,
+    "draw": "extra"
+  }
+]

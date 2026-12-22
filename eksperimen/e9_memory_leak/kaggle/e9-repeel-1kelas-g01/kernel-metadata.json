@@ -1,0 +1,20 @@
+{
+ "id": "ninalover/e9-repeel-1kelas-g01",
+ "title": "e9-repeel-1kelas-g01",
+ "code_file": "run_kaggle.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "ninalover/e9-memory-leak-code"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "ninalover/e9-acilmax-1kelas-g01",
+  "ninalover/e9-acilmax-1kelas-g01-tol01"
+ ],
+ "model_sources": []
+}

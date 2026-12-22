@@ -1,0 +1,9 @@
+   25/200 (4017s, lp 0, sla 25)
+   50/200 (6994s, lp 0, sla 50)
+   75/200 (8919s, lp 0, sla 75)
+   100/200 (10175s, lp 0, sla 100)
+   125/200 (11097s, lp 0, sla 125)
+   150/200 (11526s, lp 0, sla 150)
+   175/200 (11762s, lp 0, sla 175)
+   200/200 (11873s, lp 1, sla 199)
+acil_max {'config': '1kelas_n200_s2', 'gamma': 1.0, 'n': 200, 'max_fail': 300, 'budget_per_session': 38700.0, 'tolcap': 0.02, 'tol': 0.02, 'cond': 8650356971.858517, 'dA_rel_error': 5.623965336406247e-06, 'true_lambda_ratio': 8.615955475040609e-07, 'floor_rel': 1.9699150816392571e-07, 'eta': 0.22863456773781207, 'sessions': 1, 'rank_weyl': 200, 'verified': 200, 'time': 11873.078560590744, 'session_time': 11873.07856464386, 'stop': 'selesai (rank habis)', 'remaining_rank': 0, 'rej_sla': 0, 'rej_span': 0, 'rej_cert': 0, 'via_lp': 1, 'via_sla': 199, 'cand_benar': 200, 'cand_duplikat': 0, 'cand_salah': 0, 'reidentified': 200, 'precision': 1.0, 'lt_1pct': 200, 'lt_10pct': 200, 'median_err': 5.8147289299321895e-05}

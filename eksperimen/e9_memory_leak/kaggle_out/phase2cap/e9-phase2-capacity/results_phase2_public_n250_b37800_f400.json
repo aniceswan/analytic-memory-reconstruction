@@ -1,0 +1,28 @@
+[
+  {
+    "n": 250,
+    "recovered": 18,
+    "verified": 18,
+    "wrong_verified": 0,
+    "max_err_exact": 2.6094758527173453e-10,
+    "median_err": 1.4019810390749979e-10,
+    "rank": 250,
+    "lp_calls": 158,
+    "via_lp": 0,
+    "via_sla": 18,
+    "rejected": 140,
+    "rej_sla": 140,
+    "rej_span": 0,
+    "rej_cert": 0,
+    "sla_calls": 158,
+    "sla_iters": 33.81012658227848,
+    "time": 38108.600454092026,
+    "session_time": 38108.60045623779,
+    "remaining_rank": 232,
+    "fails_at_end": 2,
+    "init": "public",
+    "budget": 37800.0,
+    "max_fail": 400,
+    "stop": "batas waktu"
+  }
+]

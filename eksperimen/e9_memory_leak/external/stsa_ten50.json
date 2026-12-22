@@ -1,0 +1,1 @@
+{"case": "ten50", "n": 50, "classes": 10, "seed": 4, "d": 512, "M": 5000, "precision": "f32", "tol": 9.072019433594943e-05, "rank": 50, "accepted": 50, "correct": 50, "max_err": 2.911783049351013e-07, "median_err": 8.556561975947336e-08, "seconds": 50.2, "left": 0, "lps": 50, "rejected": 0, "wrong": 0}

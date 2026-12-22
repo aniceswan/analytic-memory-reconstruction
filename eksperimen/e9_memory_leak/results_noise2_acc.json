@@ -1,0 +1,92 @@
+[
+  {
+    "sigma_rel": 0,
+    "normE_over_s1": 0.0,
+    "gamma_chosen": 10.0,
+    "acc_val": 0.8398,
+    "acc_test_tuned": 0.8384,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 1e-10,
+    "normE_over_s1": 4.592749382463233e-09,
+    "gamma_chosen": 1.1777795937853532e-06,
+    "acc_val": 0.8406,
+    "acc_test_tuned": 0.8385,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 1e-08,
+    "normE_over_s1": 4.592749382463223e-07,
+    "gamma_chosen": 0.00011777795937853506,
+    "acc_val": 0.8406,
+    "acc_test_tuned": 0.8385,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 1e-06,
+    "normE_over_s1": 4.5927493824632305e-05,
+    "gamma_chosen": 0.011777795937853526,
+    "acc_val": 0.8406,
+    "acc_test_tuned": 0.8385,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 0.0001,
+    "normE_over_s1": 0.004592749382463245,
+    "gamma_chosen": 1.1777795937853563,
+    "acc_val": 0.8406,
+    "acc_test_tuned": 0.8385,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 0.001,
+    "normE_over_s1": 0.045927493824632556,
+    "gamma_chosen": 10.0,
+    "acc_val": 0.84,
+    "acc_test_tuned": 0.8384,
+    "acc_test_fixed": 0.8384,
+    "acc_test_psd": 0.8384
+  },
+  {
+    "sigma_rel": 0.01,
+    "normE_over_s1": 0.4592749382463255,
+    "gamma_chosen": 10.0,
+    "acc_val": 0.8402,
+    "acc_test_tuned": 0.8388,
+    "acc_test_fixed": 0.8388,
+    "acc_test_psd": 0.8388
+  },
+  {
+    "sigma_rel": 0.1,
+    "normE_over_s1": 4.592749382463246,
+    "gamma_chosen": 1177.7795937853566,
+    "acc_val": 0.8282,
+    "acc_test_tuned": 0.8236,
+    "acc_test_fixed": 0.3192,
+    "acc_test_psd": 0.3608
+  },
+  {
+    "sigma_rel": 1,
+    "normE_over_s1": 45.92749382463213,
+    "gamma_chosen": 11777.79593785348,
+    "acc_val": 0.7966,
+    "acc_test_tuned": 0.7891,
+    "acc_test_fixed": 0.4389,
+    "acc_test_psd": 0.4207
+  },
+  {
+    "sigma_rel": 10,
+    "normE_over_s1": 459.2749382463244,
+    "gamma_chosen": 117777.9593785356,
+    "acc_val": 0.7514,
+    "acc_test_tuned": 0.7379,
+    "acc_test_fixed": 0.2291,
+    "acc_test_psd": 0.7101
+  }
+]

@@ -1,0 +1,1 @@
+{"sigma_rel": 0.0003, "tol": 0.06, "rank": "known_n", "verified": 6, "time": 14376.013332128525, "remaining_rank": 44, "rej_sla": 424, "rej_span": 15, "benar": 6, "duplikat": 0, "salah": 0, "n_err_lt_1e1": 1, "median_err": 0.13157567542987647}

@@ -1,0 +1,25 @@
+{
+  "D": 2048,
+  "n_phase": 200,
+  "rows": [
+    {
+      "gamma": 10.0,
+      "cond": 877786089.014468,
+      "dA_rel_error": 3.183233516648916e-06,
+      "true_lambda_ratio": 7.998633197163793e-07,
+      "floor_rel": 1.270596656034032e-07,
+      "rank_weyl": 200,
+      "eta": 0.15884145239774466,
+      "tol": 0.2,
+      "verified": 0,
+      "exact": 0,
+      "lt_1pct": 0,
+      "lt_10pct": 0,
+      "reidentified": 0,
+      "median_err": null,
+      "time": 1080.7665719985962,
+      "via_lp": 0,
+      "via_sla": 0
+    }
+  ]
+}

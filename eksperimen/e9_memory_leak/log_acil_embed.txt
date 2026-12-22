@@ -1,0 +1,4 @@
+acil_embed 10.0 naive_inv {'dA_rel_error': 3.2030246676468247e-06, 'rank_est': 532, 'verified': 0, 'exact': 0, 'close_1pct': 0, 'reidentified': 0, 'time': 457.32591438293457, 'via_lp': 0, 'via_pals': 0, 'median_err': None}
+acil_embed 10.0 solve {'dA_rel_error': 3.183233516648916e-06, 'rank_est': 334, 'verified': 0, 'exact': 0, 'close_1pct': 0, 'reidentified': 0, 'time': 193.51961016654968, 'via_lp': 0, 'via_pals': 0, 'median_err': None}
+acil_embed 0.1 naive_inv {'dA_rel_error': 0.00026195416455598435, 'rank_est': 1016, 'verified': 0, 'exact': 0, 'close_1pct': 0, 'reidentified': 0, 'time': 930.153671503067, 'via_lp': 0, 'via_pals': 0, 'median_err': None}
+acil_embed 0.1 solve {'dA_rel_error': 0.00018027415147302582, 'rank_est': 338, 'verified': 0, 'exact': 0, 'close_1pct': 0, 'reidentified': 0, 'time': 188.34389185905457, 'via_lp': 0, 'via_pals': 0, 'median_err': None}

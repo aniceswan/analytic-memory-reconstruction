@@ -1,0 +1,37 @@
+[{"stream_name":"stdout","time":2.358468179,"data":"cpu: 4 jobs: [['noise_long', '3e-06', '10800', '60'], ['noise_long', '1e-05', '10800', '60'], ['noise_long', '3e-05', '10800', '60']]\n"}
+,{"stream_name":"stdout","time":302.365173282,"data":"5 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":602.366241048,"data":"10 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":902.366806146,"data":"15 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":1202.371832563,"data":"20 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":1502.37336065,"data":"25 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":1802.374308691,"data":"30 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":2102.375518704,"data":"35 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":2402.376384363,"data":"40 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":2702.377651572,"data":"45 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":3002.37925398,"data":"50 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":3302.380080455,"data":"55 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":3602.381117359,"data":"60 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":3902.381712663,"data":"65 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":4202.3822284,"data":"70 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":4502.382969771,"data":"75 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":4802.384413738,"data":"80 mnt, status: [None, None, None]\n"}
+,{"stream_name":"stdout","time":5102.388258401,"data":"85 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":5402.390057367,"data":"90 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":5702.391536151,"data":"95 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":6002.3930263,"data":"100 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":6302.394753526,"data":"105 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":6602.396176882,"data":"110 mnt, status: [None, None, 0]\n"}
+,{"stream_name":"stdout","time":6902.398463518,"data":"115 mnt, status: [0, None, 0]\n"}
+,{"stream_name":"stdout","time":7202.400992475,"data":"120 mnt, status: [0, None, 0]\n"}
+,{"stream_name":"stdout","time":7502.403371434,"data":"125 mnt, status: [0, None, 0]\n"}
+,{"stream_name":"stdout","time":7802.405474795,"data":"130 mnt, status: [0, None, 0]\n"}
+,{"stream_name":"stdout","time":8102.407462768,"data":"135 mnt, status: [0, None, 0]\n"}
+,{"stream_name":"stdout","time":8402.409672729,"data":"140 mnt, status: [0, 0, 0]\n"}
+,{"stream_name":"stdout","time":8402.410870702,"data":"selesai, kode keluar: [0, 0, 0]\n"}
+,{"stream_name":"stderr","time":8405.691056701,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8405.69108951,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8406.120424628,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8406.120460793,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8407.213205136,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8408.6862438,"data":"[NbConvertApp] Writing 284474 bytes to __results__.html\n"}
+]

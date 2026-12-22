@@ -1,0 +1,23 @@
+# Only the E9 experiment and the README pictures are published; everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/eksperimen/
+
+
+/eksperimen/*
+!/eksperimen/e9_memory_leak/
+
+# personal data, large or regenerable files
+author_local.json
+__pycache__/
+*.pyc
+*.pkl
+base_*.npz
+ckpt_*.npz
+*.tmp.npz
+*.dl.txt
+
+# kernel prepared but never run
+/eksperimen/e9_memory_leak/kaggle/e9-noise-knownn-s1e3-t02/

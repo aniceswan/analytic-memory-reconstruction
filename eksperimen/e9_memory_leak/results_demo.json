@@ -1,0 +1,16 @@
+{
+  "n": 100,
+  "recovered": 100,
+  "verified": 100,
+  "wrong_verified": 0,
+  "max_err_exact": 1.0287716919302019e-12,
+  "median_err": 1.5560917724692568e-13,
+  "rank": 100,
+  "lp_calls": 105,
+  "via_lp": 100,
+  "via_pals": 0,
+  "rejected": 6,
+  "pals_iters": null,
+  "time": 72.5333092212677,
+  "remaining_rank": 0
+}

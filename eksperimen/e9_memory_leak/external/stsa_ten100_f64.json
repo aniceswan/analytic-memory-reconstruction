@@ -1,0 +1,1 @@
+{"case": "ten100_f64", "n": 100, "classes": 10, "seed": 5, "d": 512, "M": 5000, "precision": "f64", "tol": 1e-06, "rank": 100, "accepted": 100, "correct": 100, "max_err": 2.912586584229634e-13, "median_err": 4.4982404980976225e-14, "seconds": 107.8, "left": 0, "lps": 100, "rejected": 0, "wrong": 0}

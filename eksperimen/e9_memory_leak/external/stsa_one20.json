@@ -1,0 +1,1 @@
+{"case": "one20", "n": 20, "classes": 1, "seed": 3, "d": 512, "M": 5000, "precision": "f32", "tol": 1.7427977162377297e-05, "rank": 20, "accepted": 20, "correct": 20, "max_err": 4.2709608696982004e-08, "median_err": 3.293595767178969e-08, "seconds": 34.3, "left": 0, "lps": 20, "rejected": 0, "wrong": 0}

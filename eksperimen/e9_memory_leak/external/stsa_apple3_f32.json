@@ -1,0 +1,1 @@
+{"case": "apple3_f32", "n": 3, "classes": 1, "seed": 0, "d": 512, "M": 5000, "precision": "f32", "tol": 1e-06, "rank": 3, "accepted": 3, "correct": 3, "max_err": 1.2925044159005057e-08, "median_err": 1.23704534798313e-08, "seconds": 34.6, "left": 0, "lps": 3, "rejected": 0, "wrong": 0}

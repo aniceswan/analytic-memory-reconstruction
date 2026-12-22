@@ -1,0 +1,9 @@
+mulai {"config": "1kelas_n200", "gamma": 0.01, "n": 200, "mode": "known_n", "tol": 0.02, "max_fail": 300, "budget": 39600.0, "rank_used": 200, "rank_weyl": 89, "floor_rel": 8.186580050482004e-06, "dA_rel_error": 0.0003766417520462052, "kaggle_dA_rel_error": 7.483577609456929e-05, "threads": "4"}
+   25/200 (5580s, lp 0, sla 25)
+   50/200 (8652s, lp 0, sla 50)
+   75/200 (10785s, lp 0, sla 75)
+   100/200 (13197s, lp 0, sla 100)
+   125/200 (14977s, lp 1, sla 124)
+   150/200 (15392s, lp 1, sla 149)
+   175/200 (15700s, lp 1, sla 174)
+acil_known_n {"config": "1kelas_n200", "gamma": 0.01, "n": 200, "mode": "known_n", "tol": 0.02, "max_fail": 300, "budget": 39600.0, "rank_used": 200, "rank_weyl": 89, "floor_rel": 8.186580050482004e-06, "dA_rel_error": 0.0003766417520462052, "kaggle_dA_rel_error": 7.483577609456929e-05, "threads": "4", "verified": 194, "time": 15919.7095079422, "stop": "gagal beruntun", "remaining_rank": 6, "rej_sla": 302, "rej_span": 0, "rej_cert": 0, "via_lp": 1, "via_sla": 193, "cand_benar": 190, "cand_duplikat": 0, "cand_salah": 4, "precision": 0.979381443298969, "lt_1pct": 149, "lt_10pct": 187, "median_err": 0.0036170716192428557}
