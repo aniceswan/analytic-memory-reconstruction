@@ -127,6 +127,8 @@ space opens, and the span alone no longer pins the samples down.
 | ACIL's published settings (ResNet-32 features, buffer 8192, γ = 0.1) | CIFAR-100, n = 50 | **50/50, 0 wrong** |
 | STSA client upload, float32 | n = 20 to 200, six uploads | 668/670, 0 wrong |
 | STSA client upload, float32, default client size | n = 500 and n = 1000 | **500/500 and 1000/1000**, 0 wrong |
+| Same setting, photos drawn uniformly from all 50,000 | n = 200, one draw | 200/200, 0 wrong |
+| Same setting, random vectors instead of photo features (uniform, Gaussian) | n = 200, one draw each | 200/200, 0 wrong |
 | Membership, null-space score | 60 000 candidates | all 200 members ranked first (γ ≥ 1), gap 45–360× |
 | Noise, σ = 10⁻³ | client, n = 50 | reconstruction 0–3 · membership 41/50 · accuracy 83.8 % |
 | Capacity | d = 196, D = 512 | full column rank up to n* = 316 without dead neurons, lost at 317 |

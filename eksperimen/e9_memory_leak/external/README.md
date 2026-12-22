@@ -15,6 +15,7 @@ The variant STSA-E does not upload `G` and is not tested.
 | `stsa_gram.py` | builds the upload and attacks it: `case n classes seed precision budget` |
 | `run_stsa.sh` | the runs of the paper, plus one longer 500-photo run that the paper does not use |
 | `stsa_public.py`, `feats_test.py` | the uploads of 500 and 1000 photos: fast variant, each LP started from a public CIFAR-100 test photo |
+| `stsa_random.py`, `rand_*.json` | same setting with photos drawn uniformly from all 50,000, or random vectors instead of photo features (their starts are fresh draws from the same law) |
 | `acil_official.py` | wrapper around the ACIL authors' code; prepared, not used for a reported result |
 | `check_stsa.py` | recounts every result from the saved vectors |
 | `stsa_*.json`, `stsa_*.npz` | results; `ids` = private photos, `found` = recovered vectors, `reid` = nearest neighbour |
@@ -31,5 +32,6 @@ for i in 0 1 2 3; do python3 feats.py r18 4 $i/4; done    # embeddings
 python3 feats_test.py                                     # embeddings of 2000 public test photos
 bash run_stsa.sh                                          # all runs, PYTHON=... to pick an interpreter
 python3 stsa_public.py 1000 10 21 f32 6 7200              # default client size, about 93 min
+python3 stsa_random.py 200 1 31 f32 4 280 photo          # or gauss, unif, mixed; one to three minutes
 python3 check_stsa.py                                     # recount: 668 of 670 in the float32 uploads of 20 to 200
 ```
